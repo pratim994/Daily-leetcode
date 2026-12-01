@@ -332,6 +332,7 @@
 | [0493-reverse-pairs](https://github.com/pratim994/Daily-leetcode/tree/master/0493-reverse-pairs) |
 | [0745-find-smallest-letter-greater-than-target](https://github.com/pratim994/Daily-leetcode/tree/master/0745-find-smallest-letter-greater-than-target) |
 | [0792-binary-search](https://github.com/pratim994/Daily-leetcode/tree/master/0792-binary-search) |
+| [1307-ugly-number-iii](https://github.com/pratim994/Daily-leetcode/tree/master/1307-ugly-number-iii) |
 | [1984-maximum-distance-between-a-pair-of-values](https://github.com/pratim994/Daily-leetcode/tree/master/1984-maximum-distance-between-a-pair-of-values) |
 | [2634-minimum-common-value](https://github.com/pratim994/Daily-leetcode/tree/master/2634-minimum-common-value) |
 | [3435-block-placement-queries](https://github.com/pratim994/Daily-leetcode/tree/master/3435-block-placement-queries) |
@@ -425,6 +426,7 @@
 | [0767-prime-number-of-set-bits-in-binary-representation](https://github.com/pratim994/Daily-leetcode/tree/master/0767-prime-number-of-set-bits-in-binary-representation) |
 | [0804-rotated-digits](https://github.com/pratim994/Daily-leetcode/tree/master/0804-rotated-digits) |
 | [1240-stone-game-ii](https://github.com/pratim994/Daily-leetcode/tree/master/1240-stone-game-ii) |
+| [1307-ugly-number-iii](https://github.com/pratim994/Daily-leetcode/tree/master/1307-ugly-number-iii) |
 | [1446-angle-between-hands-of-a-clock](https://github.com/pratim994/Daily-leetcode/tree/master/1446-angle-between-hands-of-a-clock) |
 | [1522-stone-game-iii](https://github.com/pratim994/Daily-leetcode/tree/master/1522-stone-game-iii) |
 | [1800-concatenation-of-consecutive-binary-numbers](https://github.com/pratim994/Daily-leetcode/tree/master/1800-concatenation-of-consecutive-binary-numbers) |
@@ -448,6 +450,7 @@
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/pratim994/Daily-leetcode/tree/master/0258-add-digits) |
+| [1307-ugly-number-iii](https://github.com/pratim994/Daily-leetcode/tree/master/1307-ugly-number-iii) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/pratim994/Daily-leetcode/tree/master/2106-find-greatest-common-divisor-of-array) |
 | [3583-sorted-gcd-pair-queries](https://github.com/pratim994/Daily-leetcode/tree/master/3583-sorted-gcd-pair-queries) |
 | [3608-find-the-number-of-subsequences-with-equal-gcd](https://github.com/pratim994/Daily-leetcode/tree/master/3608-find-the-number-of-subsequences-with-equal-gcd) |
@@ -736,6 +739,7 @@
 ## Combinatorics
 |  |
 | ------- |
+| [1307-ugly-number-iii](https://github.com/pratim994/Daily-leetcode/tree/master/1307-ugly-number-iii) |
 | [3583-sorted-gcd-pair-queries](https://github.com/pratim994/Daily-leetcode/tree/master/3583-sorted-gcd-pair-queries) |
 ## Ordered Set
 |  |
@@ -763,4 +767,20 @@
 | [0678-valid-parenthesis-string](https://github.com/pratim994/Daily-leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0886-score-of-parentheses](https://github.com/pratim994/Daily-leetcode/tree/master/0886-score-of-parentheses) |
 | [0957-minimum-add-to-make-parentheses-valid](https://github.com/pratim994/Daily-leetcode/tree/master/0957-minimum-add-to-make-parentheses-valid) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/pratim994/Daily-leetcode/tree/master/1307-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/pratim994/Daily-leetcode/tree/master/1307-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/pratim994/Daily-leetcode/tree/master/1307-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/pratim994/Daily-leetcode/tree/master/1307-ugly-number-iii) |
 <!---LeetCode Topics End-->
