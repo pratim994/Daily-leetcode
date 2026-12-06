@@ -187,6 +187,7 @@
 | [2015-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/pratim994/Daily-leetcode/tree/master/2015-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2106-find-greatest-common-divisor-of-array](https://github.com/pratim994/Daily-leetcode/tree/master/2106-find-greatest-common-divisor-of-array) |
 | [2107-find-unique-binary-string](https://github.com/pratim994/Daily-leetcode/tree/master/2107-find-unique-binary-string) |
+| [2201-valid-arrangement-of-pairs](https://github.com/pratim994/Daily-leetcode/tree/master/2201-valid-arrangement-of-pairs) |
 | [2245-destroying-asteroids](https://github.com/pratim994/Daily-leetcode/tree/master/2245-destroying-asteroids) |
 | [2248-minimum-cost-of-buying-candies-with-discount](https://github.com/pratim994/Daily-leetcode/tree/master/2248-minimum-cost-of-buying-candies-with-discount) |
 | [2265-partition-array-according-to-given-pivot](https://github.com/pratim994/Daily-leetcode/tree/master/2265-partition-array-according-to-given-pivot) |
@@ -292,6 +293,7 @@
 | [0744-network-delay-time](https://github.com/pratim994/Daily-leetcode/tree/master/0744-network-delay-time) |
 | [0801-is-graph-bipartite](https://github.com/pratim994/Daily-leetcode/tree/master/0801-is-graph-bipartite) |
 | [1300-critical-connections-in-a-network](https://github.com/pratim994/Daily-leetcode/tree/master/1300-critical-connections-in-a-network) |
+| [2201-valid-arrangement-of-pairs](https://github.com/pratim994/Daily-leetcode/tree/master/2201-valid-arrangement-of-pairs) |
 | [2582-minimum-score-of-a-path-between-two-cities](https://github.com/pratim994/Daily-leetcode/tree/master/2582-minimum-score-of-a-path-between-two-cities) |
 | [2583-divide-nodes-into-the-maximum-number-of-groups](https://github.com/pratim994/Daily-leetcode/tree/master/2583-divide-nodes-into-the-maximum-number-of-groups) |
 | [3235-minimum-cost-to-convert-string-i](https://github.com/pratim994/Daily-leetcode/tree/master/3235-minimum-cost-to-convert-string-i) |
@@ -526,6 +528,7 @@
 | [1079-sum-of-root-to-leaf-binary-numbers](https://github.com/pratim994/Daily-leetcode/tree/master/1079-sum-of-root-to-leaf-binary-numbers) |
 | [1285-balance-a-binary-search-tree](https://github.com/pratim994/Daily-leetcode/tree/master/1285-balance-a-binary-search-tree) |
 | [1300-critical-connections-in-a-network](https://github.com/pratim994/Daily-leetcode/tree/master/1300-critical-connections-in-a-network) |
+| [2201-valid-arrangement-of-pairs](https://github.com/pratim994/Daily-leetcode/tree/master/2201-valid-arrangement-of-pairs) |
 | [2582-minimum-score-of-a-path-between-two-cities](https://github.com/pratim994/Daily-leetcode/tree/master/2582-minimum-score-of-a-path-between-two-cities) |
 | [2583-divide-nodes-into-the-maximum-number-of-groups](https://github.com/pratim994/Daily-leetcode/tree/master/2583-divide-nodes-into-the-maximum-number-of-groups) |
 | [3561-remove-methods-from-project](https://github.com/pratim994/Daily-leetcode/tree/master/3561-remove-methods-from-project) |
@@ -783,4 +786,16 @@
 |  |
 | ------- |
 | [1307-ugly-number-iii](https://github.com/pratim994/Daily-leetcode/tree/master/1307-ugly-number-iii) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2201-valid-arrangement-of-pairs](https://github.com/pratim994/Daily-leetcode/tree/master/2201-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2201-valid-arrangement-of-pairs](https://github.com/pratim994/Daily-leetcode/tree/master/2201-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2201-valid-arrangement-of-pairs](https://github.com/pratim994/Daily-leetcode/tree/master/2201-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
