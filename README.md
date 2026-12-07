@@ -64,6 +64,7 @@
 | [2017-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/pratim994/Daily-leetcode/tree/master/2017-minimum-number-of-flips-to-make-the-binary-string-alternating) |
 | [2076-sum-of-digits-of-string-after-convert](https://github.com/pratim994/Daily-leetcode/tree/master/2076-sum-of-digits-of-string-after-convert) |
 | [2107-find-unique-binary-string](https://github.com/pratim994/Daily-leetcode/tree/master/2107-find-unique-binary-string) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pratim994/Daily-leetcode/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/pratim994/Daily-leetcode/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2319-longest-substring-of-one-repeating-character](https://github.com/pratim994/Daily-leetcode/tree/master/2319-longest-substring-of-one-repeating-character) |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/pratim994/Daily-leetcode/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -273,6 +274,7 @@
 | [1756-minimum-deletions-to-make-string-balanced](https://github.com/pratim994/Daily-leetcode/tree/master/1756-minimum-deletions-to-make-string-balanced) |
 | [2001-jump-game-vii](https://github.com/pratim994/Daily-leetcode/tree/master/2001-jump-game-vii) |
 | [2017-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/pratim994/Daily-leetcode/tree/master/2017-minimum-number-of-flips-to-make-the-binary-string-alternating) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pratim994/Daily-leetcode/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/pratim994/Daily-leetcode/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2708-find-the-string-with-lcp](https://github.com/pratim994/Daily-leetcode/tree/master/2708-find-the-string-with-lcp) |
 | [2855-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/pratim994/Daily-leetcode/tree/master/2855-maximum-number-of-jumps-to-reach-the-last-index) |
@@ -557,6 +559,7 @@
 | [1845-largest-submatrix-with-rearrangements](https://github.com/pratim994/Daily-leetcode/tree/master/1845-largest-submatrix-with-rearrangements) |
 | [1956-maximum-element-after-decreasing-and-rearranging](https://github.com/pratim994/Daily-leetcode/tree/master/1956-maximum-element-after-decreasing-and-rearranging) |
 | [1961-maximum-ice-cream-bars](https://github.com/pratim994/Daily-leetcode/tree/master/1961-maximum-ice-cream-bars) |
+| [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/pratim994/Daily-leetcode/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2245-destroying-asteroids](https://github.com/pratim994/Daily-leetcode/tree/master/2245-destroying-asteroids) |
 | [2248-minimum-cost-of-buying-candies-with-discount](https://github.com/pratim994/Daily-leetcode/tree/master/2248-minimum-cost-of-buying-candies-with-discount) |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/pratim994/Daily-leetcode/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
